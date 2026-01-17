@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+php 
+
+body {
+    background: linear-gradient(135deg, #f5e6d3, #d2b48c);
+}
+
+.profile-card {
+    border-radius: 20px;
+    background-color: #fffaf3;
+}
+
+.profile-img {
+    width: 220px;
+    height: 220px;
+    border-radius: 9999px;
+    object-fit: cover;
+    border: 6px solid #d2b48c;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.profile-name {
+    font-weight: 700;
+    color: #6f4e37;
+}
+
+.profile-subtitle {
+    color: #9c7c5c;
+}
+
+.profile-list li {
+    margin-bottom: 8px;
+    color: #6f4e37;
+}
+
+.btn-coksu {
+    background: linear-gradient(135deg, #c19a6b, #a67b5b);
+    color: white;
+    border-radius: 9999px;
+    padding: 10px 25px;
+}
+
+.btn-coksu:hover {
+    background: linear-gradient(135deg, #a67b5b, #8b5a2b);
+}
